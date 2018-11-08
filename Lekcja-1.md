@@ -9,19 +9,22 @@
 
 ### Zadanie 1:
 
-•	Utwórz http server i wyloguj do konsoli wiadomosc na jakim porcie server został uruchomiony
+* 	Utwórz http server i wyloguj do konsoli wiadomosc na jakim porcie server został uruchomiony
 
-•	Utwórz kilka endpointów dla różnych http method np. POST i GET
+* 	Utwórz kilka endpointów dla różnych http method np. POST i GET
 
-•	Wyslać odpowiedz do klienta na kilka sposobów np:
-* `res.sendFile(‘index.html’)`,
-*  `res.send(‘<h1>Hello</h1>’)`,
-*  `res.json({message: ‘Hello’})`
+* 	Wyslać odpowiedz do klienta na kilka sposobów np:
+
+ `res.sendFile(‘index.html’)`,
+
+  `res.send(‘<h1>Hello</h1>’)`,
+
+  `res.json({message: ‘Hello’})`
 
 ### Zadanie 2:
 
-•	Użyj `express.Router` class do utworzenia modułowych procedur obsługi endpointów dla **produktów i orderów**
+* 	Użyj `express.Router` class do utworzenia modułowych procedur obsługi endpointów dla **produktów i orderów**
 
-•	Zaimportuj nowo zdefiniowane endpointy do app.js i zarejestruj poprawnie
+* 	Zaimportuj nowo zdefiniowane endpointy do app.js i zarejestruj poprawnie
 
-•	Przetestuj nowe api w Postmanie
+* 	Przetestuj nowe api w Postmanie
